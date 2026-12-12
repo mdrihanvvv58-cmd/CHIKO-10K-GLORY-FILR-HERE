@@ -649,7 +649,7 @@ async def _trigger_squad_restart(ts: dict, reason: str='Squad restart'):
         if ev is not None:
             ev.set()
     await _team_member_reset(keep_leader=False, ts=ts)
-    print_warning(f'[SQUAD] {reason} (cycle #{ts['epoch']})')
+    print_warning(f'[SQUAD] {reason} (cycle #{ts["epoch"]})')
 _team_state = _new_team_state()
 _team_states: Dict[str, dict] = {'default': _team_state}
 
