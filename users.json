@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "de5e6c2c49eef6557e62b67231386e357f407f8d6b3772f3ba45b14d138cc51b",
+    "is_admin": true,
+    "credits": 1000009,
+    "guilds": [],
+    "created": 1797004493.2979715
+  },
+  "chikoxglory": {
+    "password": "0a518b431e6cc5eccd849d79820c4eb3316cd7ae369ecb4bcfbeb5e1bde200f4",
+    "is_admin": false,
+    "credits": 4,
+    "guilds": [
+      {
+        "guild_id": "3107760565",
+        "clan_id": "3107760565",
+        "count": 4,
+        "region": "BD",
+        "at": 1797050163.1936471
+      }
+    ],
+    "created": 1797050064.2375329
+  }
+}
